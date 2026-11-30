@@ -1,4 +1,4 @@
-// 1. Cambio de Tema Oscuro / Claro 
+// 1. Cambio de Tema Oscuro / Claro //
 const btnTheme = document.getElementById('btn-theme');
 
 // Cargar tema guardado al abrir la página
@@ -17,6 +17,14 @@ if (btnTheme) {
   });
 }
 
+// 2. Descarga de CV
+const btnCv = document.getElementById('btn-cv');
+if (btnCv) {
+  btnCv.addEventListener('click', (e) => {
+    e.preventDefault();
+    alert('Enlaza aquí la ruta de tu CV en PDF.');
+  });
+}
 
 // 3. Envío del formulario de contacto
 const contactForm = document.getElementById('contact-form');
@@ -34,5 +42,4 @@ if (contactForm) {
       statusMsg.textContent = '';
     }, 4000);
   });
-}
-
+};
