@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productos y servicios | Ruta Clara</title>
+  <meta name="description" content="Carga pesada, distribución express, cadena de frío, última milla y almacenamiento. Cotiza tu envío en línea en segundos.">
+  <meta name="theme-color" content="#10231c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('rc-tema');document.documentElement.dataset.tema=t||(matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro');}catch(e){}</script>
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+  <header class="cabecera" id="cabecera">
+    <div class="wrap cabecera__in">
+      <a class="marca" href="index.html"><span class="marca__punto"></span>Ruta Clara</a>
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="btn btn--sm" href="#cotizador">Cotizar</a>
+      </nav>
+      <div class="tools">
+        <button class="btn-modo" id="btn-modo" type="button" aria-label="Cambiar tema" aria-pressed="false">
+          <svg class="i-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13.2A8.4 8.4 0 1 1 10.8 3a6.6 6.6 0 0 0 10.2 10.2Z"/></svg>
+          <svg class="i-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="hamburguesa" id="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="velo" id="velo"></div>
+
+  <main>
+    <section class="pagina-hero">
+      <div class="wrap">
+        <nav class="migas" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a><span>/</span><span>Productos</span>
+        </nav>
+        <h1>Servicios pensados para cada tipo de carga</h1>
+        <p>Filtra por categoría, revisa las condiciones de cada servicio y calcula tu tarifa estimada sin salir de la página.</p>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="seccion">
+      <div class="wrap">
+        <div class="head" data-reveal>
+          <span class="etiqueta">Catálogo</span>
+          <h2>Elige el servicio que necesitas</h2>
+        </div>
+
+        <div class="chips" data-filtros role="group" aria-label="Filtrar servicios por categoría">
+          <button class="chip activo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="chip" type="button" data-filtro="pesada" aria-pressed="false">Carga pesada</button>
+          <button class="chip" type="button" data-filtro="express" aria-pressed="false">Express</button>
+          <button class="chip" type="button" data-filtro="logistica" aria-pressed="false">Logística</button>
+          <button class="chip" type="button" data-filtro="refrigerada" aria-pressed="false">Refrigerada</button>
+          <span class="chips__cuenta" id="cuenta-filtro" aria-live="polite">6 servicios</span>
+        </div>
+
+        <div class="catalogo">
+          <article class="item" data-categoria="pesada" data-reveal>
+            <div class="item__media">
+              <span class="item__tag">Carga pesada</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10v9H2z"/><path d="M12 10h4l3.5 3.5V16H12z"/><circle cx="6" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Carga pesada y tractomula</h3>
+              <p>Movilización de grandes volúmenes y mercancía industrial a nivel nacional, con vehículos de hasta 32 toneladas.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="item" data-categoria="express" data-reveal>
+            <div class="item__media item__media--barro">
+              <span class="item__tag">Express</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Distribución express</h3>
+              <p>Entregas prioritarias el mismo día o en 24 horas en las zonas urbanas donde está tu cliente final.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="item" data-categoria="logistica" data-reveal>
+            <div class="item__media item__media--lima">
+              <span class="item__tag">Logística</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Almacenamiento y cross-docking</h3>
+              <p>Bodega propia con control de inventario, preparación de pedidos y despacho diario desde un solo punto.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="item" data-categoria="refrigerada" data-reveal>
+            <div class="item__media item__media--papel">
+              <span class="item__tag">Refrigerada</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.5 7l17 10M20.5 7l-17 10"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Cadena de frío</h3>
+              <p>Transporte refrigerado entre 2 y 8 °C con registro de temperatura para alimentos y farmacéuticos.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="item" data-categoria="express" data-reveal>
+            <div class="item__media item__media--barro">
+              <span class="item__tag">Última milla</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6M5 14l3-6h5l3 6M13 8V5h3"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Última milla urbana</h3>
+              <p>Motos y vans para entregas puerta a puerta en ciudades principales, con evidencia fotográfica.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="item" data-categoria="logistica" data-reveal>
+            <div class="item__media">
+              <span class="item__tag">Consolidado</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 10h3l3 3v4h-6z"/><path d="M3 11h12"/></svg>
+            </div>
+            <div class="item__cuerpo">
+              <h3>Carga consolidada (LTL)</h3>
+              <p>Comparte el vehículo con otras cargas y paga solo por el espacio que usas. Ideal para volúmenes medianos.</p>
+              <a class="item__link" href="contacto.html">Cotizar este servicio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COTIZADOR -->
+    <section class="seccion seccion--tenue" id="cotizador">
+      <div class="wrap">
+        <div class="head" data-reveal>
+          <span class="etiqueta">Cotizador</span>
+          <h2>Calcula tu tarifa estimada</h2>
+          <p class="lead">Es un cálculo automático: el valor final se confirma con las condiciones exactas de recogida y entrega.</p>
+        </div>
+
+        <div class="calc" data-reveal>
+          <form id="form-cotiza" novalidate>
+            <div class="calc__grid">
+              <div class="campo">
+                <label for="origen">Origen</label>
+                <select class="select" id="origen">
+                  <option value="bogota">Bogotá</option>
+                  <option value="medellin">Medellín</option>
+                  <option value="cali">Cali</option>
+                  <option value="barranquilla">Barranquilla</option>
+                  <option value="bucaramanga">Bucaramanga</option>
+                  <option value="cartagena">Cartagena</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="destino">Destino</label>
+                <select class="select" id="destino">
+                  <option value="medellin">Medellín</option>
+                  <option value="bogota">Bogotá</option>
+                  <option value="cali">Cali</option>
+                  <option value="barranquilla">Barranquilla</option>
+                  <option value="bucaramanga">Bucaramanga</option>
+                  <option value="cartagena">Cartagena</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="peso">Peso (kg)</label>
+                <input class="input" type="number" id="peso" min="1" max="32000" step="1" value="500">
+              </div>
+              <div class="campo">
+                <label for="servicio-calc">Tipo de servicio</label>
+                <select class="select" id="servicio-calc">
+                  <option value="estandar">Carga estándar</option>
+                  <option value="express">Distribución express</option>
+                  <option value="pesada">Carga pesada</option>
+                  <option value="refrigerada">Cadena de frío</option>
+                </select>
+              </div>
+            </div>
+
+            <button class="btn btn--lima btn--bloque" type="submit">
+              Calcular tarifa
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="calc__nota">Sin costo ni compromiso. Tarifas sujetas a disponibilidad de flota y condiciones de acceso.</p>
+          </form>
+
+          <div class="calc__out" aria-live="polite">
+            <small>Valor estimado</small>
+            <div class="calc__precio" id="calc-precio">$0</div>
+            <div class="calc__fila"><span>Tiempo estimado</span><strong id="calc-tiempo">—</strong></div>
+            <div class="calc__fila"><span>Ruta</span><strong id="calc-ruta">—</strong></div>
+            <div class="calc__fila"><span>Servicio</span><strong id="calc-servicio">—</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="seccion">
+      <div class="wrap" style="max-width:820px">
+        <div class="head" data-reveal>
+          <span class="etiqueta">Preguntas frecuentes</span>
+          <h2>Lo que más nos preguntan</h2>
+        </div>
+
+        <details class="faq" data-reveal>
+          <summary>¿Cuánto tarda una entrega nacional?</summary>
+          <p>Entre 1 y 3 días hábiles según el corredor y el tipo de servicio. Las rutas Bogotá–Medellín y Bogotá–Cali suelen resolverse en 24 horas; trayectos hacia la costa pueden tomar hasta 3 días.</p>
+        </details>
+        <details class="faq" data-reveal>
+          <summary>¿La carga va asegurada?</summary>
+          <p>Todos los despachos cuentan con póliza de responsabilidad civil. Si tu mercancía requiere cobertura especial por valor declarado, lo gestionamos al momento de la cotización.</p>
+        </details>
+        <details class="faq" data-reveal>
+          <summary>¿Puedo rastrear mi envío?</summary>
+          <p>Sí. Cada despacho recibe un número de guía y tu coordinador te comparte el estado en tiempo real, además del reporte de entrega con evidencia.</p>
+        </details>
+        <details class="faq" data-reveal>
+          <summary>¿Trabajan con recogidas programadas?</summary>
+          <p>Programamos ventanas de recogida diarias o semanales según tu operación, con confirmación el día anterior y aviso del conductor al llegar.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap">
+      <div class="pie__grid">
+        <div class="pie__marca">
+          <a class="marca" href="index.html"><span class="marca__punto"></span>Ruta Clara</a>
+          <p>Transportamos lo que mueve tu negocio: carga seca, refrigerada y distribución urbana en toda Colombia.</p>
+          <div class="redes">
+            <a class="red" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a class="red" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7.5 10.5V17M7.5 7.6v.01M11.5 17v-3.6a2.2 2.2 0 0 1 4.4 0V17"/></svg></a>
+            <a class="red" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V7c0-1 .5-1.5 1.6-1.5H17V3h-2.2C12.4 3 11 4.4 11 6.6V8.5H9V11h2v10h3V11h2.2l.4-2.5H14Z"/></svg></a>
+            <a class="red" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4.5-7.8L21 3l-1.2 4.5A8.9 8.9 0 0 1 21 12Z"/><path d="M8.8 9.2c.3 2.6 2.4 4.7 5 5 .5.1 1.1-.4 1.1-1v-.6l-1.8-.7-.8.8a5.4 5.4 0 0 1-1.9-1.9l.8-.8-.7-1.8h-.6c-.6 0-1.1.5-1.1 1Z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <div class="pie__lista">
+            <a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a>
+            <a href="productos.html">Productos</a><a href="clientes.html">Clientes</a>
+            <a href="contacto.html">Contacto</a>
+          </div>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <div class="pie__lista">
+            <a href="productos.html">Carga pesada</a><a href="productos.html">Distribución express</a>
+            <a href="productos.html">Cadena de frío</a><a href="productos.html">Almacenamiento</a>
+            <a href="#cotizador">Cotizador en línea</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <div class="pie__lista">
+            <a href="tel:+573106281215">+57 310 628 1215</a>
+            <a href="mailto:hola@rutaclara.co">hola@rutaclara.co</a>
+            <a href="contacto.html">Av. Logística #45-120, Bogotá</a>
+            <a href="contacto.html">Lun–Vie 7:00–18:00</a>
+          </div>
+        </div>
+      </div>
+      <div class="pie__final">
+        <span>© <span data-anio>2026</span> Ruta Clara S.A.S. Todos los derechos reservados.</span>
+        <span><a href="#">Privacidad</a> · <a href="#">Tratamiento de datos</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="arriba" id="arriba" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <script src="js/app.js"></script>
+</body>
+</html>

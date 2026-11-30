@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productos y servicios | Transportadora</title>
+<meta name="description" content="Transporte de carga pesada, distribución express y logística comercial. Rutas optimizadas, monitoreo satelital y entregas a tiempo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ 
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Transportadora, inicio"><i></i>TRANSPORTADORA</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html" class="activo" aria-current="page">Productos</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+ 
+<main>
+  <div class="cabecera"><div class="wrap"><h1>Nuestros servicios</h1><p>Una flota moderna lista para adaptarse a las necesidades logísticas de tu empresa.</p></div></div>
+  <section class="bloque"><div class="wrap">
+    <div class="filtros" role="group" aria-label="Filtrar por categoría">
+      <button class="filtro on" data-f="todos">Todos</button>
+      <button class="filtro" data-f="transporte">Transporte</button>
+      <button class="filtro" data-f="distribucion">Distribución</button>
+      <button class="filtro" data-f="logistica">Logística</button>
+    </div>
+    <div class="grid g3" id="catalogo">
+      <article class="card prod" data-c="transporte"><div class="img"><svg viewBox="0 0 48 48"><rect x="3" y="12" width="26" height="18" rx="2"/><path d="M29 18h9l7 7v5H29z"/><circle cx="12" cy="34" r="4"/><circle cx="37" cy="34" r="4"/></svg></div><div class="cuerpo"><span class="etiqueta">Transporte</span><h3>Carga pesada</h3><p>Movilización de grandes volúmenes y mercancía industrial a nivel nacional.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+      <article class="card prod" data-c="transporte"><div class="img"><svg viewBox="0 0 48 48"><path d="M6 14l18-8 18 8v20l-18 8-18-8z"/><path d="M6 14l18 8 18-8M24 22v20"/></svg></div><div class="cuerpo"><span class="etiqueta">Transporte</span><h3>Carga consolidada</h3><p>Comparte espacio con otros envíos y paga solo por el volumen que usas.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+      <article class="card prod" data-c="distribucion"><div class="img"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 4"/></svg></div><div class="cuerpo"><span class="etiqueta">Distribución</span><h3>Distribución express</h3><p>Envíos rápidos y entregas prioritarias en la puerta del cliente.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+      <article class="card prod" data-c="distribucion"><div class="img"><svg viewBox="0 0 48 48"><path d="M24 43S9 30 9 19a15 15 0 0130 0c0 11-15 24-15 24z"/><circle cx="24" cy="19" r="5"/></svg></div><div class="cuerpo"><span class="etiqueta">Distribución</span><h3>Última milla urbana</h3><p>Reparto en ciudad con ventanas horarias y confirmación de entrega.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+      <article class="card prod" data-c="logistica"><div class="img"><svg viewBox="0 0 48 48"><path d="M5 20L24 6l19 14v22H5z"/><path d="M16 42V28h16v14"/></svg></div><div class="cuerpo"><span class="etiqueta">Logística</span><h3>Logística comercial</h3><p>Almacenamiento temporal, control de inventario y gestión completa de despachos.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+      <article class="card prod" data-c="logistica"><div class="img"><svg viewBox="0 0 48 48"><path d="M24 5l16 6v11c0 11-7 18-16 21C15 40 8 33 8 22V11z"/><path d="M17 24l5 5 9-10"/></svg></div><div class="cuerpo"><span class="etiqueta">Logística</span><h3>Seguro y monitoreo</h3><p>Póliza de carga y seguimiento satelital con reportes en tiempo real.</p><a href="contacto.html" class="btn btn-o">Cotizar</a></div></article>
+    </div>
+  </div></section>
+</main>
+ 
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="index.html" class="logo"><i></i>TRANSPORTADORA</a><p style="margin-top:1rem">Carga pesada, distribución express y logística comercial en todo el territorio.</p></div>
+      <div><h4>Páginas</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="productos.html">Productos</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul><li>310 628 1215</li><li>info@transportadora.com</li><li><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="copy">© <span id="anio"></span> Transportadora. Todos los derechos reservados.</div>
+  </div>
+</footer>
+ 
+<script src="js/app.js"></script>
+</body>
+</html>

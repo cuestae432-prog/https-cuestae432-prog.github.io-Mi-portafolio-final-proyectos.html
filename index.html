@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Mi portafolio<span>
+    <nav>
+      <a href="index.html" class="active">Sobre mí</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button id="btn-theme" class="btn-theme" title="Cambiar tema"></button>
+  </header>
+
+  <main class="container">
+    <!-- Sección Sobre mí -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge-pink">Sobre mí</span>
+        <h1>Hola soy Elis Ester Cuesta Perez</h1>
+        <h2>Desarrolladora de software</h2>
+        <p class="descripcion">
+          Me gusta la programación. Me dedico a crear páginas interactivas y adaptables a cualquier dispositivo, para ofrecer la mejor experiencia.
+        </p>
+        <div class="hero-buttons">
+          <a href="proyectos.html" class="btn-pink">Ver proyectos →</a>
+          <a href="contacto.html" class="btn-outline">Contactar</a>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="img/imagenperfil.png" alt="Foto de perfil">
+      </div>
+    </section>
+
+    <!-- Sección 3 Proyectos Destacados -->
+    <section class="destacados">
+      <h2 class="section-title">Proyectos Destacados</h2>
+      
+      <div class="grid-proyectos">
+        <!-- Destacado 1 -->
+        <article class="card">
+          <div class="card-top">
+            <h3>Proyecto 1</h3>
+            <a href="proyectos/p1/index.html" target="_blank" class="link-proyecto">Ver proyecto →</a>
+          </div>
+          <img src="img/imagen1.png" alt="Proyecto 1">
+        </article>
+
+        <!-- Destacado 2 -->
+        <article class="card">
+          <div class="card-top">
+            <h3>Proyecto 2</h3>
+            <a href="proyectos/p2/web.html" target="_blank" class="link-proyecto">Ver proyecto →</a>
+          </div>
+          <img src="img/imagen2.png" alt="Proyecto 2">
+        </article>
+
+        <!-- Destacado 3 -->
+        <article class="card">
+          <div class="card-top">
+            <h3>Proyecto 3</h3>
+            <a href="proyectos/p3/index.html" target="_blank" class="link-proyecto">Ver proyecto →</a>
+          </div>
+          <img src="img/imagen3.png" alt="Proyecto 3">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+

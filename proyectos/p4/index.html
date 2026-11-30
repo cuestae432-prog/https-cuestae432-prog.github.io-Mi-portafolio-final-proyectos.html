@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Tailwind CSS</title>    
+    <!-- Script de Tailwind CSS Play CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100 min-h-screen lg:h-screen lg:overflow-hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 place-items-center p-4 gap-4">
+
+    <!-- Tarjeta de Perfil -->
+    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-8 max-w-sm w-full">
+        <h1 class="text-2xl font-bold text-gray-800 dark:text-white">Elis Cuesta</h1>
+        <p class="text-gray-500 dark:text-gray-400 mt-1">Analista de software</p>
+        <p class="text-gray-600 dark:text-gray-300 mt-4">Construyo páginas rápidas y modernas con HTML y Tailwind CSS</p>
+        <a href="#" class="mt-6 inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">Contactar</a>
+    </div>
+
+    <!-- Sección de Textos de Ejemplo -->
+    <div class="space-y-2 w-full max-w-md">
+        <p class="text-slate-900 dark:text-slate-100">Texto casi negro, ideal para títulos.</p>
+        <p class="text-slate-600 dark:text-slate-400">Texto gris medio, ideal para párrafos.</p>
+        <p class="text-slate-400 dark:text-slate-500">Texto gris claro, ideal para ayudas y notas.</p>
+        <div class="bg-emerald-600 text-white p-4 rounded-lg">Texto blanco sobre verde.</div>
+    </div>
+
+    <!-- Tarjeta Estilizada con Bordes -->
+    <div class="border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm bg-white dark:bg-gray-800 max-w-md w-full">
+        <div class="p-4 border-b border-gray-200 dark:border-gray-700">
+            <h3 class="font-bold text-gray-800 dark:text-white">Encabezado</h3>
+        </div>
+        <div class="p-4 text-gray-600 dark:text-gray-300">Contenido de la tarjeta.</div>
+        <div class="p-4 border-t border-gray-200 dark:border-gray-700 text-sm text-gray-400">Pie de página</div>
+    </div>
+
+    <!-- Tarjeta de Producto -->
+    <div class="max-w-xs bg-white dark:bg-gray-800 rounded-2xl shadow-md overflow-hidden w-full lg:row-span-2">
+        <img src="producto.jpg" alt="Producto" class="w-full h-48 object-cover">
+        <div class="p-5">
+            <h3 class="font-bold text-lg text-gray-800 dark:text-white">Teclado mecánico</h3>
+            <p class="text-gray-500 dark:text-gray-400 mt-1">Compacto y silencioso.</p>
+            <div class="flex items-center justify-between mt-4">
+                <span class="text-xl font-bold text-gray-800 dark:text-white">$120.000</span>
+                <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm px-3 py-2 rounded-lg">Agregar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cuadrícula Básica (Grid de 3 columnas) -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl w-full">
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Tarjeta 1</div>
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Tarjeta 2</div>
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Tarjeta 3</div>
+    </div>
+
+    <!-- Botones de Prueba -->
+    <div class="flex flex-wrap gap-4 items-center justify-center">
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">Guardar</button>
+        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors">Guardar</button>
+        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg focus:outline-blue-600">Guardar</button>
+    </div>
+
+    <!-- Grid responsiva (1 col en móvil, 3 en pantallas medianas) -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl w-full">
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Uno</div>
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Dos</div>
+        <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow text-center">Tres</div>
+    </div>
+
+    <!-- Formulario de Inicio de Sesión -->
+    <form class="max-w-md w-full bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-md space-y-4 lg:col-span-2">
+        <div>
+            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Correo</label>
+            <input type="email" placeholder="tucorreo@ejemplo.com"
+                class="w-full border border-gray-300 dark:border-gray-600 bg-transparent rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Contraseña</label>
+            <input type="password" class="w-full border border-gray-300 dark:border-gray-600 bg-transparent rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+        </div>
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg transition-colors">
+            Iniciar sesión
+        </button>
+    </form>
+
+    <!-- Clases Personalizadas simuladas -->
+    <div class="text-center space-y-4">
+        <h1 class="font-titulos text-3xl font-bold text-blue-500">Panel principal</h1>
+        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg">
+            Guardar
+        </button>
+    </div>
+
+    <!-- Contenedor Principal (Main) -->
+    <main class="max-w-3xl mx-auto px-4 py-8 w-full">
+        <!-- Contenido centrado y legible -->
+    </main>
+
+</body>
+</html>
+

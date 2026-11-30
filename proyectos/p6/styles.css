@@ -1,0 +1,60 @@
+/* Paleta de Colores y Estilos Globales */
+:root {
+    --primary: #d63384;      /* Rosa Maquillaje */
+    --accent: #6f42c1;       /* Morado Elegante */
+    --bg-light: #fff0f5;     /* Fondo Rosado Claro */
+    --text-dark: #212529;    /* Texto Principal */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--white);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary) !important;
+}
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+.text-pink {
+    color: var(--primary);
+}
+
+/* Secciones y Componentes */
+.hero {
+    background: linear-gradient(135deg, var(--bg-light) 0%, #ffe4e1 100%);
+    padding: 60px 0;
+}
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+.btn-primary:hover {
+    background-color: #b8236c;
+    border-color: #b8236c;
+}
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.footer {
+    background-color: #212529;
+    color: var(--white);
+    padding: 30px 0;
+    margin-top: auto;
+}

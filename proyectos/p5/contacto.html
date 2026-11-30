@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | Transportadora</title>
+<meta name="description" content="Transporte de carga pesada, distribución express y logística comercial. Rutas optimizadas, monitoreo satelital y entregas a tiempo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ 
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Transportadora, inicio"><i></i>TRANSPORTADORA</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+ 
+<main>
+  <div class="cabecera"><div class="wrap"><h1>Ponte en contacto</h1><p>¿Tienes dudas o necesitas una cotización? Escríbenos y te responderemos a la brevedad.</p></div></div>
+  <section class="bloque"><div class="wrap dos">
+    <div class="rev">
+      <form id="formContacto" novalidate>
+        <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name"><div class="err" id="e-nombre"></div></div>
+        <div><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email"><div class="err" id="e-email"></div></div>
+        <div><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Origen, destino y tipo de carga"></textarea><div class="err" id="e-mensaje"></div></div>
+        <button class="btn btn-p" type="submit">Enviar mensaje</button>
+        <div id="exito" role="status">Mensaje enviado. Te responderemos en menos de 24 horas.</div>
+      </form>
+    </div>
+    <div class="rev">
+      <div class="datos">
+        <p><b>Teléfono</b>310 628 1215</p>
+        <p><b>Correo</b>info@transportadora.com</p>
+        <p><b>Dirección</b>Av. Principal Logística #456, Medellín</p>
+        <p><b>Horarios</b>Lunes a viernes, 7:00 a. m. – 6:00 p. m.<br>Sábados, 8:00 a. m. – 1:00 p. m.</p>
+      </div>
+      <div class="redes"><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="LinkedIn">LinkedIn</a></div>
+      <iframe class="mapa" title="Ubicación en Medellín" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-75.62%2C6.20%2C-75.54%2C6.28&amp;layer=mapnik"></iframe>
+    </div>
+  </div></section>
+</main>
+ 
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="index.html" class="logo"><i></i>TRANSPORTADORA</a><p style="margin-top:1rem">Carga pesada, distribución express y logística comercial en todo el territorio.</p></div>
+      <div><h4>Páginas</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="productos.html">Productos</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul><li>310 628 1215</li><li>info@transportadora.com</li><li><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="copy">© <span id="anio"></span> Transportadora. Todos los derechos reservados.</div>
+  </div>
+</footer>
+ 
+<script src="js/app.js"></script>
+</body>
+</html>

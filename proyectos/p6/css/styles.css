@@ -1,0 +1,80 @@
+/* Paleta de Colores Pastel y Estilos Globales */
+:root {
+    --primary: #ffb6c1;      /* Rosa Pastel Claro */
+    --accent: #ffc0cb;       /* Rosa Pastel */
+    --bg-light: #ffffff;     /* Fondo Blanco */
+    --text-dark: #2c3e50;    /* Texto Principal Oscuro */
+    --white: #ffffff;
+    --card-bg: #ffffff;
+}
+
+[data-theme="dark"] {
+    --primary: #ffb6c1;
+    --accent: #ffc0cb;
+    --bg-light: #1a1a1a;
+    --text-dark: #f5f5f5;
+    --white: #1a1a1a;
+    --card-bg: #2d2d2d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+    font-weight: bold;
+    color: var(--text-dark) !important;
+}
+.nav-link {
+    color: var(--text-dark) !important;
+}
+.nav-link:hover {
+    color: #ffb6c1 !important;
+}
+
+/* Secciones y Componentes */
+.hero {
+    background-color: #fff0f5;
+    padding: 60px 0;
+}
+[data-theme="dark"] .hero {
+    background-color: #2d2d2d;
+}
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #2c3e50;
+    font-weight: bold;
+}
+.btn-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #2c3e50;
+}
+.card {
+    border: none;
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+    color: var(--text-dark);
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.footer {
+    background-color: var(--white);
+    color: var(--text-dark);
+    padding: 30px 0;
+    margin-top: auto;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}

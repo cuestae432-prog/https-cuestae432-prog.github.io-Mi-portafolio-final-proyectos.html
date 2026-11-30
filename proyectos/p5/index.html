@@ -1,0 +1,107 @@
+index.html
+Inicio
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transportadora | Carga, distribución y logística en Colombia</title>
+<meta name="description" content="Transporte de carga pesada, distribución express y logística comercial. Rutas optimizadas, monitoreo satelital y entregas a tiempo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ 
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Transportadora, inicio"><i></i>TRANSPORTADORA</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul id="menu">
+        <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+ 
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Tu carga llega <b>a tiempo.</b> Siempre.</h1>
+        <p>Transporte de carga pesada, distribución express y logística comercial en todo el territorio, con monitoreo en ruta las 24 horas.</p>
+        <div class="acciones">
+          <a href="contacto.html" class="btn btn-p">Solicitar cotización</a>
+          <a href="productos.html" class="btn btn-s">Ver servicios</a>
+        </div>
+      </div>
+      <div class="rastreo">
+        <h3>Rastrea tu envío</h3>
+        <form id="formRastreo" novalidate>
+          <label for="guia">Número de guía</label>
+          <input id="guia" placeholder="Ej: TR-104587" autocomplete="off">
+          <button class="btn btn-p" type="submit">Consultar estado</button>
+        </form>
+        <div id="resRastreo" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="ruta" aria-hidden="true">
+      <svg class="camion" viewBox="0 0 80 40"><rect x="0" y="6" width="50" height="24" rx="3" fill="#f2b705"/><path d="M52 14h14l10 10v6H52z" fill="#fff"/><circle cx="14" cy="32" r="6" fill="#2b3036" stroke="#fff" stroke-width="2"/><circle cx="62" cy="32" r="6" fill="#2b3036" stroke="#fff" stroke-width="2"/></svg>
+    </div>
+  </section>
+ 
+  <section class="bloque">
+    <div class="wrap">
+      <div class="intro rev"><h2>Por qué mover tu carga con nosotros</h2><p>Cada envío pasa por los mismos tres compromisos.</p></div>
+      <div class="grid g3">
+        <article class="card rev"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Rapidez</h3><p>Optimizamos las rutas para que tus envíos lleguen en el menor tiempo posible.</p></article>
+        <article class="card rev"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Seguridad</h3><p>Monitoreo satelital y personal calificado protegen cada carga de origen a destino.</p></article>
+        <article class="card rev"><div class="ico"><svg viewBox="0 0 24 24"><path d="M8 12l3 3 5-6"/><rect x="3" y="4" width="18" height="16" rx="3"/></svg></div><h3>Confianza</h3><p>Somos el aliado de tu negocio, con transparencia en cada paso del proceso logístico.</p></article>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="bloque oscuro">
+    <div class="wrap">
+      <div class="intro rev"><h2>Nuestros servicios</h2></div>
+      <div class="grid g3">
+        <article class="card rev" style="background:var(--asfalto-2);border-color:#3a4047"><h3>Carga pesada</h3><p style="color:#aeb4bb">Movilización de grandes volúmenes y mercancía industrial a nivel nacional.</p></article>
+        <article class="card rev" style="background:var(--asfalto-2);border-color:#3a4047"><h3>Distribución express</h3><p style="color:#aeb4bb">Entregas prioritarias directamente en la puerta de tu cliente.</p></article>
+        <article class="card rev" style="background:var(--asfalto-2);border-color:#3a4047"><h3>Logística comercial</h3><p style="color:#aeb4bb">Almacenamiento, control de inventario y gestión completa de despachos.</p></article>
+      </div>
+      <p style="margin-top:2rem"><a href="productos.html" class="btn btn-p">Ver todos los servicios</a></p>
+    </div>
+  </section>
+ 
+  <section class="cita"><div class="wrap rev">
+    <blockquote>Redujimos en un tercio nuestros tiempos de entrega entre ciudades.</blockquote>
+    <cite>Laura Mejía, directora de operaciones en Distribuidora Andina</cite>
+  </div></section>
+ 
+  <section class="bloque oscuro cta-final"><div class="wrap rev">
+    <h2>¿Necesitas mover mercancía esta semana?</h2>
+    <p>Cuéntanos origen, destino y tipo de carga. Te respondemos con una cotización el mismo día.</p>
+    <a href="contacto.html" class="btn btn-p">Cotizar ahora</a>
+  </div></section>
+</main>
+ 
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="index.html" class="logo"><i></i>TRANSPORTADORA</a><p style="margin-top:1rem">Carga pesada, distribución express y logística comercial en todo el territorio.</p></div>
+      <div><h4>Páginas</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="productos.html">Productos</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul><li>310 628 1215</li><li>info@transportadora.com</li><li><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="copy">© <span id="anio"></span> Transportadora. Todos los derechos reservados.</div>
+  </div>
+</footer>
+ 
+<script src="js/app.js"></script>
+</body>
+</html>

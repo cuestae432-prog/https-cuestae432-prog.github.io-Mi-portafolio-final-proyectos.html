@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi sitio web</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Encabezado -->
+    <header class="w-full px-6 md:px-12 py-5 flex justify-between items-center shadow-sm">
+        <h1 class="text-2xl font-bold">MiSitio</h1>
+        <nav class="flex gap-6">
+            <a href="#inicio" class="hover:text-blue-600">Inicio</a>
+            <a href="#acerca" class="hover:text-blue-600">Acerca de</a>
+        </nav>
+    </header>
+
+    <main class="w-full px-6 md:px-12 lg:px-20">
+
+        <!-- Perfil -->
+        <section id="inicio" class="py-12 text-center">
+            <div class="max-w-sm mx-auto bg-pink-100 rounded-lg p-8">
+                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4"></div>
+                <h2 class="text-2xl font-bold">Elis Cuesta</h2>
+                <p class="text-gray-600 mt-2">Analista de software</p>
+                <button class="bg-blue-500 text-white px-5 py-2 rounded-md mt-5 hover:bg-blue-600">
+                    Ver perfil
+                </button>
+            </div>
+        </section>
+
+        <!-- Lista de tareas -->
+        <section class="py-10">
+            <h2 class="text-2xl font-bold mb-6">Mis tareas</h2>
+
+            <div class="space-y-3">
+                <div class="bg-purple-100 border border-gray-200 rounded-lg p-4">
+                    <p class="line-through text-gray-400">Terminar los ejercicios de HTML</p>
+                </div>
+
+                <div class="bg-blue-100 border border-gray-200 rounded-lg p-4">
+                    <p>Practicar CSS y Tailwind</p>
+                </div>
+
+                <div class="bg-green-100 border border-gray-200 rounded-lg p-4">
+                    <p>Organizar mi proyecto web</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería -->
+        <section class="py-10">
+            <h2 class="text-2xl font-bold mb-6">Galería</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-pink-100 rounded-lg p-12 text-center">Imagen 1</div>
+                <div class="bg-purple-100 rounded-lg p-12 text-center">Imagen 2</div>
+                <div class="bg-blue-100 rounded-lg p-12 text-center">Imagen 3</div>
+                <div class="bg-green-100 rounded-lg p-12 text-center">Imagen 4</div>
+                <div class="bg-yellow-100 rounded-lg p-12 text-center">Imagen 5</div>
+                <div class="bg-orange-100 rounded-lg p-12 text-center">Imagen 6</div>
+            </div>
+        </section>
+
+        <!-- Formulario -->
+        <section class="py-10">
+            <h2 class="text-2xl font-bold mb-6">Formulario de registro</h2>
+
+            <form class="max-w-xl mx-auto space-y-4">
+                <div>
+                    <label class="block mb-2">Nombre</label>
+                    <input type="text" placeholder="Escribe tu nombre"
+                        class="w-full border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                </div>
+
+                <div>
+                    <label class="block mb-2">Correo</label>
+                    <input type="email" placeholder="Escribe tu correo"
+                        class="w-full border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                </div>
+
+                <div>
+                    <label class="block mb-2">Contraseña</label>
+                    <input type="password" placeholder="Escribe tu contraseña"
+                        class="w-full border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                </div>
+
+                <button type="submit" class="w-full bg-green-500 text-white py-3 rounded-md hover:bg-green-600">
+                    Registrarse
+                </button>
+            </form>
+        </section>
+
+        <!-- Precios -->
+        <section id="acerca" class="py-10">
+            <h2 class="text-2xl font-bold mb-6">Planes y precios</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div class="bg-yellow-100 rounded-lg p-8 text-center">
+                    <h3 class="text-xl font-bold">Básico</h3>
+                    <p class="text-3xl font-bold my-4">$20.000</p>
+                    <p class="text-gray-600">Para comenzar</p>
+                    <button class="bg-gray-700 text-white px-5 py-2 rounded-md mt-5">
+                        Elegir plan
+                    </button>
+                </div>
+
+                <div class="bg-blue-100 border-2 border-blue-300 rounded-lg p-8 text-center shadow-lg">
+                    <h3 class="text-xl font-bold">Pro</h3>
+                    <p class="text-3xl font-bold my-4">$40.000</p>
+                    <p class="text-gray-600">Para trabajar mejor</p>
+                    <button class="bg-blue-500 text-white px-5 py-2 rounded-md mt-5">
+                        Elegir plan
+                    </button>
+                </div>
+
+                <div class="bg-green-100 rounded-lg p-8 text-center">
+                    <h3 class="text-xl font-bold">Empresas</h3>
+                    <p class="text-3xl font-bold my-4">$80.000</p>
+                    <p class="text-gray-600">Para equipos de trabajo</p>
+                    <button class="bg-gray-700 text-white px-5 py-2 rounded-md mt-5">
+                        Elegir plan
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-6 mt-8 border-t border-gray-200">
+        <p class="text-gray-500">Mi sitio web - 2026</p>
+    </footer>
+
+</body>
+</html>
+
